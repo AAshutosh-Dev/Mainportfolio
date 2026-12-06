@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashutosh Aryal | Web Developer &amp; Creative Designer</title>
+    <meta name="description"
+        content="Portfolio of Ashutosh Aryal — Web Developer &amp; Creative Designer focused on algorithms, systems thinking, and refined digital experiences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header id="header" class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="#hero" class="logo" aria-label="Ashutosh Aryal Home">
+                AA<span class="logo-dot">.</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Talk</a>
+                <button class="hamburger" id="menuToggle" type="button" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="navOverlay">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="nav-overlay" id="navOverlay" aria-hidden="true">
+            <ul class="nav-overlay-links">
+                <li><a href="#hero" class="nav-item">Home</a></li>
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#projects" class="nav-item">Projects</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section with Atmospheric Mountain Background & 3D Animated Portrait Deck -->
+        <section id="hero" class="hero">
+            <div class="hero-bg" aria-hidden="true">
+                <img src="assets/images/bg-mountains.webp" alt="" class="hero-bg-image">
+                <div class="hero-bg-scrim"></div>
+                <div class="hero-spotlight" id="heroSpotlight"></div>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-content reveal-on-load">
+                    <div class="status-pill">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Available for Freelance &amp; Full-Time Roles</span>
+                    </div>
+
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Ashutosh Aryal</h1>
+
+                    <h2 class="hero-role">
+                        <span class="typing-prefix">Web Developer &amp;</span>
+                        <span class="typing-text">Creative Designer</span><span class="typing-cursor"
+                            aria-hidden="true"></span>
+                    </h2>
+
+                    <p class="hero-tagline">
+                        &ldquo;I understand algorithms and systems, <span class="highlight">better than
+                            words</span>.&rdquo;
+                    </p>
+
+                    <div class="cta-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Work</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+
+                    <div class="hero-socials" aria-label="Social Media Links">
+                        <a href="https://www.linkedin.com/in/ashutosh-aryal-80767a345/" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.facebook.com/arwan.aryal" target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ashutosh.6999/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Interactive 3D Kinetic Photo Showcase -->
+                <div class="hero-showcase reveal-on-load" aria-label="Interactive photo gallery of Ashutosh Aryal">
+                    <div class="showcase-halo" aria-hidden="true"></div>
+
+                    <div class="photo-deck" id="photoDeck" tabindex="0"
+                        aria-roledescription="carousel" aria-label="Portrait showcase">
+                        <div class="deck-cards" id="deckCards">
+                            <figure class="deck-card is-active" data-index="0"
+                                data-caption="Golden Hour · Portrait">
+                                <img src="assets/images/ashutosh-portrait.webp"
+                                    alt="Close-up outdoor portrait of Ashutosh Aryal at golden hour"
+                                    class="card-photo photo-portrait">
+                                <div class="card-sheen" aria-hidden="true"></div>
+                            </figure>
+
+                            <figure class="deck-card is-next" data-index="1"
+                                data-caption="Horizon · Golden Dusk">
+                                <img src="assets/images/ashutosh-horizon.webp"
+                                    alt="Ashutosh Aryal standing on a sunlit ridge looking toward the horizon"
+                                    class="card-photo photo-horizon">
+                                <div class="card-sheen" aria-hidden="true"></div>
+                            </figure>
+
+                            <figure class="deck-card is-back" data-index="2"
+                                data-caption="Summit · Above the Clouds">
+                                <img src="assets/images/ashutosh-summit.webp"
+                                    alt="Ashutosh Aryal standing atop a mountain ridge beneath sunlit clouds"
+                                    class="card-photo photo-summit">
+                                <div class="card-sheen" aria-hidden="true"></div>
+                            </figure>
+                        </div>
+
+                        <button class="deck-expand-btn" id="deckExpandBtn" type="button"
+                            aria-label="Open full-size photo view" title="Expand photo">
+                            <i class="fas fa-expand-alt" aria-hidden="true"></i>
+                        </button>
+
+                        <div class="deck-hud">
+                            <div class="deck-meta">
+                                <span class="deck-counter" id="deckCounter">01 / 03</span>
+                                <span class="deck-caption" id="deckCaption">Golden Hour · Portrait</span>
+                            </div>
+
+                            <div class="deck-controls">
+                                <div class="deck-progress" id="deckDots" role="tablist" aria-label="Select photo">
+                                    <button type="button" class="deck-dot is-active" data-slide="0"
+                                        aria-label="Show photo 1"></button>
+                                    <button type="button" class="deck-dot" data-slide="1"
+                                        aria-label="Show photo 2"></button>
+                                    <button type="button" class="deck-dot" data-slide="2"
+                                        aria-label="Show photo 3"></button>
+                                </div>
+
+                                <div class="deck-arrows">
+                                    <button type="button" class="deck-arrow" id="deckPrev"
+                                        aria-label="Previous photo">
+                                        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                                    </button>
+                                    <button type="button" class="deck-arrow" id="deckNext" aria-label="Next photo">
+                                        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+                <span class="scroll-line"></span>
+                <span class="scroll-label">Scroll</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">01 · Profile</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-pillars">
+                        <div class="pillar-card">
+                            <div class="pillar-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Systems &amp; Algorithms</h3>
+                                <p>Structured problem-solving, clean data flow, and thoughtful engineering foundations.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-icon"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Design Precision</h3>
+                                <p>Intentional typography, balanced whitespace, and purposeful motion that enhances UX.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-card">
+                            <div class="pillar-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>Modern Web Craft</h3>
+                                <p>Responsive, accessible interfaces and scalable web applications built end to end.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <h3>Bridging Engineering Rigor &amp; Visual Aesthetics</h3>
+                        <p>
+                            I am a passionate web developer with a keen eye for design. I bridge the gap between
+                            engineering and aesthetics to create seamless, responsive digital experiences.
+                        </p>
+                        <p>
+                            Grounded in algorithms, systems thinking, and modern web technologies, I enjoy building
+                            things that live on the internet—whether that be clean websites, interactive interfaces, or
+                            full-stack web applications.
+                        </p>
+
+                        <div class="about-meta-grid">
+                            <div class="meta-box">
+                                <span class="meta-label">Name</span>
+                                <span class="meta-value">Ashutosh Aryal</span>
+                            </div>
+                            <div class="meta-box">
+                                <span class="meta-label">Discipline</span>
+                                <span class="meta-value">Web Dev &amp; UI Design</span>
+                            </div>
+                            <div class="meta-box">
+                                <span class="meta-label">Availability</span>
+                                <span class="meta-value meta-accent">Open to Work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">02 · Capabilities</span>
+                    <h2 class="section-title">Skills &amp; Stack</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-html5" aria-hidden="true"></i>
+                        <h3>HTML5</h3>
+                        <span>Semantic Markup</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-css3-alt" aria-hidden="true"></i>
+                        <h3>CSS3</h3>
+                        <span>Layout &amp; Motion</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-js" aria-hidden="true"></i>
+                        <h3>JavaScript</h3>
+                        <span>Interactive Logic</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-react" aria-hidden="true"></i>
+                        <h3>React</h3>
+                        <span>Component Architecture</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-git-alt" aria-hidden="true"></i>
+                        <h3>Git</h3>
+                        <span>Version Control</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-palette" aria-hidden="true"></i>
+                        <h3>UI Design</h3>
+                        <span>Visual Systems</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-microchip" aria-hidden="true"></i>
+                        <h3>Algorithms</h3>
+                        <span>Systems Thinking</span>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-mobile-screen" aria-hidden="true"></i>
+                        <h3>Responsive UI</h3>
+                        <span>Cross-Device Craft</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">03 · Selected Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-visual project-visual-1">
+                            <span class="project-index">01</span>
+                            <div class="project-preview-badge">Full-Stack App</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Full-Stack Web Application</h3>
+                            <p>A modern web application built with React and Node.js, focused on clean architecture and
+                                responsive performance.</p>
+                            <div class="tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>REST API</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-visual project-visual-2">
+                            <span class="project-index">02</span>
+                            <div class="project-preview-badge">Commerce</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platform</h3>
+                            <p>A streamlined online storefront with cart state management and Stripe checkout
+                                integration.</p>
+                            <div class="tags">
+                                <span>JavaScript</span>
+                                <span>Stripe</span>
+                                <span>UI/UX</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-visual project-visual-3">
+                            <span class="project-index">03</span>
+                            <div class="project-preview-badge">Interactive UI</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Motion-Driven Portfolio System</h3>
+                            <p>An editorial portfolio experience featuring layered CSS/JS animations, responsive grids,
+                                and clean visual hierarchy.</p>
+                            <div class="tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section reveal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">04 · Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's Build Something Meaningful</h3>
+                        <p>
+                            I'm currently available for freelance projects, collaborations, or full-time opportunities.
+                            Reach out directly or connect on any of the platforms below.
+                        </p>
+
+                        <div class="contact-details">
+                            <a href="mailto:ashutosh@example.com" class="detail-item">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <span>ashutosh@example.com</span>
+                            </a>
+                        </div>
+
+                        <div class="social-cards">
+                            <a href="https://www.linkedin.com/in/ashutosh-aryal-80767a345/" target="_blank"
+                                rel="noopener noreferrer" class="social-card" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                <div>
+                                    <strong>LinkedIn</strong>
+                                    <span>ashutosh-aryal</span>
+                                </div>
+                            </a>
+                            <a href="https://www.facebook.com/arwan.aryal" target="_blank" rel="noopener noreferrer"
+                                class="social-card" aria-label="Facebook">
+                                <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Facebook</strong>
+                                    <span>arwan.aryal</span>
+                                </div>
+                            </a>
+                            <a href="https://www.instagram.com/ashutosh.6999/" target="_blank" rel="noopener noreferrer"
+                                class="social-card" aria-label="Instagram">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Instagram</strong>
+                                    <span>@ashutosh.6999</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="name" placeholder="Jane Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="jane@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" rows="4"
+                                placeholder="Tell me about your project or opportunity..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Photo Lightbox Modal -->
+    <div class="lightbox" id="photoLightbox" aria-hidden="true" role="dialog" aria-modal="true"
+        aria-label="Photo preview">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo preview">
+            <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="lightbox-body">
+            <img src="" alt="" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Ashutosh Aryal. All rights reserved.</p>
+            <a href="#hero" class="back-to-top" aria-label="Back to top">
+                <span>Back to top</span>
+                <i class="fas fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
